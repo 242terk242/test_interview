@@ -1,0 +1,15 @@
+[project]
+name = "test-interview"
+version = "0.1.0"
+description = "interview test"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.123.9",
+]
+
+[tool.uvicorn]
+factory = false
+reload = true
+host = "0.0.0.0"
+port = 3000
